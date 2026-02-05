@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">行业服务助手</string>
+    <string name="chat_title">智能咨询</string>
+    <string name="settings_title">设置</string>
+    <string name="send">发送</string>
+    <string name="voice_input">语音输入</string>
+    <string name="stop_recording">停止录音</string>
+    <string name="play_voice">播放语音</string>
+    <string name="placeholder_input">请输入您的问题…</string>
+    <string name="recording_permission_required">需要录音权限</string>
+    <string name="network_error">网络错误</string>
+    <string name="server_error">服务器错误</string>
+    <string name="dark_mode">深色模式</string>
+    <string name="light_mode">浅色模式</string>
+    <string name="theme">主题</string>
+    <string name="industry_template">行业模板</string>
+    <string name="clear_history">清空历史</string>
+    <string name="server_url">服务器地址</string>
+    <string name="aliyun_access_key">阿里云AccessKey</string>
+    <string name="aliyun_access_key_secret">阿里云AccessKeySecret</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="clear_history_confirm">确定要清空所有聊天记录吗？</string>
+    <string name="yes">是</string>
+    <string name="no">否</string>
+    <string name="general">通用</string>
+    <string name="finance">金融</string>
+    <string name="legal">法律</string>
+    <string name="medical">医疗</string>
+    <string name="education">教育</string>
+    <string name="technology">科技</string>
+    <string name="real_estate">房地产</string>
+    <string name="consulting">咨询</string>
+</resources>
